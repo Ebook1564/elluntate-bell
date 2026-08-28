@@ -1,0 +1,198 @@
+{
+  "profile": {
+    "name": "Elluntate Bell",
+    "linkedinUrl": "https://www.linkedin.com/in/elluntate-bell-131a9a3a",
+    "title": "National Truck Protection / Premium 2000",
+    "bio": "Currently serving as Director of Dealer Performance at National Truck Protection\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Elluntate Bell Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "right-now-revelation",
+      "title": "Right Now Revelation",
+      "author": "Elluntate Bell",
+      "cover": "./assets/cover_right-now-revelation.jpg",
+      "desc": "A book by Elluntate Bell.",
+      "fullDesc": "Published work by Elluntate Bell.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/38659577-right-now-revelation",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Right Now Revelation",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Elluntate Bell offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Right Now Revelation', Elluntate Bell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Elluntate Bell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Elluntate Bell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Right Now Revelation' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Right Now Revelation",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Right Now Revelation' are brought together in a powerful synthesis. Elluntate Bell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Right Now Revelation'. Elluntate Bell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Elluntate Bell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Right Now Revelation' is arguably one of the most important works by Elluntate Bell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-2",
+      "title": "Upcoming Title 2",
+      "author": "Elluntate Bell",
+      "cover": null,
+      "desc": "An upcoming book by Elluntate Bell, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Elluntate Bell.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "subscription",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 2",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Elluntate Bell offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 2', Elluntate Bell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Elluntate Bell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Elluntate Bell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 2' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 2",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 2' are brought together in a powerful synthesis. Elluntate Bell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 2'. Elluntate Bell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Elluntate Bell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 2' is arguably one of the most important works by Elluntate Bell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Elluntate Bell",
+      "cover": null,
+      "desc": "An upcoming book by Elluntate Bell, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Elluntate Bell.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Elluntate Bell offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 3', Elluntate Bell delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Elluntate Bell",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Elluntate Bell explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Elluntate Bell leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Elluntate Bell has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Elluntate Bell traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Elluntate Bell to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/17728400.Elluntate_Bell",
+  "backgroundStyle": "emerald"
+}
